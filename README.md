@@ -24,7 +24,6 @@ M.Sc. student in Information & Communication Engineering at TU Darmstadt. I work
 ## Also
 
 - Selected for the RIMA Summer School on walking robots (FZI Karlsruhe, Aug 2026): behaviour trees, navigation and perception on Spot and Go2 in simulation
-- 1st place, House of Developers Hackathon (GDSC VIT, data science track, 2022)
 - Preprint: *Image-based character recognition to decode temple inscriptions*, [arXiv:2405.17449](https://arxiv.org/abs/2405.17449)
 
 **Tools:** Python, C++, PyTorch, OpenCV, ROS 1 / ROS 2, MoveIt, Gazebo, Docker, Git, Linux
